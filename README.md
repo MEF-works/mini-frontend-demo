@@ -1,6 +1,6 @@
-# Checkout Flow Demo - Frontend
+# Sovereign Checkout Demo – Frontend
 
-A clean, minimal React + Vite frontend designed to demonstrate a checkout flow for a demo backend.
+A lightweight React + Vite storefront demonstrating multi-rail checkout behavior for high-risk and unstable payment environments.
 
 ## Tech Stack
 
